@@ -4,7 +4,7 @@ Bu kılavuz, Raspberry Pi'de TensorFlow Lite'ın nasıl kurulacağı ve nesne al
 
 TensorFlow Lite (TFLite) modelleri, Raspberry Pi'deki normal TensorFlow modellerinden çok daha hızlı çalışır.
 
-**Bölüm 1 -** Raspberry Pi'de TensorFlow Lite Nesne Algılama Modellerinin Ayarlanması ve Çalıştırılması
+
 
 Raspberry Pi'de TensorFlow Lite kurmak normal TensorFlow'dan çok daha kolay! TensorFlow Lite'ı kurmak için gereken adımlar 
 
