@@ -15,7 +15,7 @@ Raspberry Pi'de TensorFlow Lite kurmak normal TensorFlow'dan çok daha kolay! Te
 **5**  TensorFlow Lite modelini çalıştırın!
 
 Ayrıca bu kılavuzda  bir YouTube videosu hazırladım: https://www.youtube.com/watch?v=H3EL1m2sW1Q
-**Adım-1 ** Raspberry Pi'yi güncelleyin;
+**Adım-1** Raspberry Pi'yi güncelleyin;
 
 İlk olarak Raspide bir terminal açıp aşağıdaki kodları yapıştıralım.
 
