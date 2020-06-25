@@ -1,6 +1,6 @@
 ****RASPBERRY PI ILE NESNE ALGILAMA****
 
-[](https://drive.google.com/file/d/1u2S7Q3I1eRI6MedYYBLLHL06Rx4iGUtq/view?usp=sharing)
+![](C:\Users\engbkr\Desktop\MASTER\GÖMÜLÜ SİSTEM\github için)
 
 Bu kılavuz, Raspberry Pi'de TensorFlow Lite'ın nasıl kurulacağı ve nesne algılama modellerini çalıştırmak için nasıl kullanılacağı hakkında adım adım talimatlar sağlar.Bu kaynak da aynı isimli EdjeElectronicsin projesinden yararlanılmıştır.
 
